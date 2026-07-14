@@ -6,7 +6,7 @@ class Usuario {
     }
 
     saludo() {
-        console.log(`Hola ${this.nombre}`)
+        return `Hola ${this.nombre} \n`;
     }
 }
 

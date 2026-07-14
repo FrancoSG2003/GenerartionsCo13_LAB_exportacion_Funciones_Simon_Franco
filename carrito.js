@@ -12,9 +12,9 @@ class Carrito {
                 producto: producto,
                 cantidad: cantidad
             });
-            return "Producto agregado al carrito";
+            return "Producto agregado al carrito \n";
         } else {
-            return "Lo sentimos, no tenemos stock en el momento";
+            return "Lo sentimos, no tenemos stock en el momento\n ";
         }
     }
 
